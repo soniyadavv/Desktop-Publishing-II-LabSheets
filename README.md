@@ -1,4 +1,4 @@
-# Practical 02 - Basic Photo Editing and Retouching
+# Practical 03 - Layers and Masks - Travel Poster Composite
 
 ## Student Details
 - **Name:** SONI YADAV
@@ -7,19 +7,19 @@
 - **Semester:** 3rd Sem
 
 ## Objective
-To perform basic photo editing and retouching using cropping, straightening, Brightness/Contrast adjustments, Color Balance/Saturation adjustments, and spot removal with the Healing Brush or Clone Stamp tool.
+To understand layers and masks by creating a travel poster composite using at least three photographs on separate layers, layer masks for blending, the Move/Transform tools, and at least one layer style such as Drop Shadow or Outer Glow.
 
 ## Tools Used
-- Crop Tool (cropping and straightening)
-- Brightness/Contrast
-- Color Balance
-- Hue/Saturation
-- Spot Healing Brush / Clone Stamp Tool
+- Layers Panel
+- Layer Masks
+- Move Tool
+- Free Transform
+- Layer Styles (Drop Shadow / Outer Glow)
+- Type Tool
 
 ## Output
 The final artwork was created using Adobe Photoshop and exported as JPG.
 
 ## Files Included
-- **PSD Source:** `Practical_02_SONI_YADAV_25310041.psd`
-- **Output:** `Practical_02_SONI_YADAV_25310041.jpg`
-- **Comparison:** `Before_After_Practical_02.jpg`
+- **PSD Source:** `Practical_03_SONI_YADAV_25310041.psd`
+- **Output:** `Practical_03_SONI_YADAV_25310041.jpg`
