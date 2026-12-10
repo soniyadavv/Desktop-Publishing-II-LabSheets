@@ -1,4 +1,4 @@
-# Practical 05 - Filters, Custom Brushes and Blending Modes
+# Practical 06 - Promotional Poster - Hackathon / College Event
 
 ## Student Details
 - **Name:** SONI YADAV
@@ -7,18 +7,20 @@
 - **Semester:** 3rd Sem
 
 ## Objective
-To apply filters, custom brushes, and blending modes in a 1200x800 pixel document using two Photoshop filters, a custom brush, layer styles, and two blending modes such as Multiply or Overlay.
+To complete a promotional poster project for a Hackathon or College Event integrating Module 1 and Module 2 skills, using at least three layers, adjustment layers, advanced selections, filters, blending modes, custom brushes, and structured layer naming.
 
 ## Tools Used
-- Filter Gallery (Gaussian Blur, Add Noise)
-- Custom Brush (Edit > Define Brush Preset)
-- Layer Styles
-- Blending Modes (Multiply, Overlay)
+- Layers Panel (structured naming)
+- Adjustment Layers
+- Quick Selection / Select and Mask
+- Filters
+- Blending Modes
+- Custom Brushes
 - Type Tool
 
 ## Output
-The final artwork was created using Adobe Photoshop and exported as PNG.
+The final artwork was created using Adobe Photoshop and exported as JPG.
 
 ## Files Included
-- **PSD Source:** `Practical_05_SONI_YADAV_25310041.psd`
-- **Output:** `Practical_05_SONI_YADAV_25310041.png`
+- **PSD Source:** `Practical_06_SONI_YADAV_25310041.psd`
+- **Output:** `Practical_06_SONI_YADAV_25310041.jpg`
