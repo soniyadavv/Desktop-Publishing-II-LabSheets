@@ -1,4 +1,4 @@
-# Practical 03 - Layers and Masks - Travel Poster Composite
+# Practical 04 - Advanced Selections and Non-Destructive Color Correction
 
 ## Student Details
 - **Name:** SONI YADAV
@@ -7,19 +7,18 @@
 - **Semester:** 3rd Sem
 
 ## Objective
-To understand layers and masks by creating a travel poster composite using at least three photographs on separate layers, layer masks for blending, the Move/Transform tools, and at least one layer style such as Drop Shadow or Outer Glow.
+To practice advanced selection techniques and non-destructive color correction using Quick Selection/Magic Wand, edge refinement, at least two adjustment layers (e.g., Curves, Levels, Hue/Saturation), and layer masks controlling the adjustments.
 
 ## Tools Used
-- Layers Panel
+- Quick Selection Tool / Magic Wand Tool
+- Select and Mask (Refine Edge)
+- Curves Adjustment Layer
+- Levels / Hue-Saturation Adjustment Layer
 - Layer Masks
-- Move Tool
-- Free Transform
-- Layer Styles (Drop Shadow / Outer Glow)
-- Type Tool
 
 ## Output
 The final artwork was created using Adobe Photoshop and exported as JPG.
 
 ## Files Included
-- **PSD Source:** `Practical_03_SONI_YADAV_25310041.psd`
-- **Output:** `Practical_03_SONI_YADAV_25310041.jpg`
+- **PSD Source:** `Practical_04_SONI_YADAV_25310041.psd`
+- **Output:** `Practical_04_SONI_YADAV_25310041.jpg`
