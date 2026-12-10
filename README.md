@@ -1,4 +1,4 @@
-# Practical 04 - Advanced Selections and Non-Destructive Color Correction
+# Practical 05 - Filters, Custom Brushes and Blending Modes
 
 ## Student Details
 - **Name:** SONI YADAV
@@ -7,18 +7,18 @@
 - **Semester:** 3rd Sem
 
 ## Objective
-To practice advanced selection techniques and non-destructive color correction using Quick Selection/Magic Wand, edge refinement, at least two adjustment layers (e.g., Curves, Levels, Hue/Saturation), and layer masks controlling the adjustments.
+To apply filters, custom brushes, and blending modes in a 1200x800 pixel document using two Photoshop filters, a custom brush, layer styles, and two blending modes such as Multiply or Overlay.
 
 ## Tools Used
-- Quick Selection Tool / Magic Wand Tool
-- Select and Mask (Refine Edge)
-- Curves Adjustment Layer
-- Levels / Hue-Saturation Adjustment Layer
-- Layer Masks
+- Filter Gallery (Gaussian Blur, Add Noise)
+- Custom Brush (Edit > Define Brush Preset)
+- Layer Styles
+- Blending Modes (Multiply, Overlay)
+- Type Tool
 
 ## Output
-The final artwork was created using Adobe Photoshop and exported as JPG.
+The final artwork was created using Adobe Photoshop and exported as PNG.
 
 ## Files Included
-- **PSD Source:** `Practical_04_SONI_YADAV_25310041.psd`
-- **Output:** `Practical_04_SONI_YADAV_25310041.jpg`
+- **PSD Source:** `Practical_05_SONI_YADAV_25310041.psd`
+- **Output:** `Practical_05_SONI_YADAV_25310041.png`
